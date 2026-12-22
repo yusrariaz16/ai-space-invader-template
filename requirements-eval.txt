@@ -1,0 +1,2 @@
+# Extra packages for evaluation/ (plots). The game itself only needs pyproject.toml.
+matplotlib>=3.8
